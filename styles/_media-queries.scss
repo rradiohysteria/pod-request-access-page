@@ -1,0 +1,16 @@
+@use 'globals' as *;
+
+@media screen and (min-width: $breakpoint-tablet) {
+    body {
+        &::after {
+            background-image: none;
+        }
+    }
+
+    .background-img {
+        display: inline;
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+}

@@ -1,0 +1,38 @@
+@use 'variables' as *;
+
+@mixin text-1 {
+    text-transform: uppercase;
+    font-weight: 300;
+    font-size: 2rem;
+    line-height: 1.2;
+    letter-spacing: $spacing-0;
+
+    @media screen and (min-width: $breakpoint-tablet) {
+        font-size: 3rem;
+    }
+}
+
+@mixin text-2 {
+    font-weight: 300;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    letter-spacing: $spacing-0;
+
+    @media screen and (min-width: $breakpoint-tablet) {
+        font-size: 1.125rem;
+    }
+}
+
+@mixin form-text {
+    font-weight: 700;
+    font-size: 0.875rem;
+    line-height: 2;
+    letter-spacing: $spacing-0;
+}
+
+@mixin flex-center($direction) {
+    display: flex;
+    flex-direction: $direction;
+    align-items: center;
+    justify-content: center;
+}
