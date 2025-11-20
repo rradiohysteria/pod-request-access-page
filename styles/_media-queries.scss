@@ -1,16 +1,21 @@
 @use 'globals' as *;
 
 @media screen and (min-width: $breakpoint-tablet) {
+    body {
+        align-items: flex-start;
+        gap: $spacing-1300;
+    }
+
     .background {
         width: 100%;
         height: 100vh;
-        position: absolute;
+        position: fixed;
         overflow: hidden;
 
         &__img {
             background: url('../assets/tablet/image-host.jpg') no-repeat top right / contain;
             width: 100%;
-            height: 80%;
+            height: 85%;
             position: absolute;
             opacity: 1;
         }
@@ -20,23 +25,56 @@
             width: 14.5rem;
             height: 100%;
             position: absolute;
-            bottom: 14%;
-            right: -15%;
+            bottom: 9%;
+            right: -11%;
         }
     }
     
     .content {
         z-index: 2;
+        align-items: flex-start;
+        width: 85%;
+        background-color: $blue-950;
+        padding-right: $spacing-800;
+
         &__text {
             order: 1;
+            text-align: start;
+            width: 85%;
         }
 
         &__logos {
             order: 3;
+            padding-top: $spacing-300;
+            gap: $spacing-500;
+
+            img {
+                max-height: 1.875rem;
+
+                &:nth-child(3) {
+                    max-height: 1.125rem;
+                }
+                &:nth-child(4) {
+                    max-height: 1.625rem;
+                }
+            }
         }
 
         &__form {
             order: 2;
+            flex-direction: row;
+            position: relative;
+            width: 85%;
+
+            input {
+                height: 3.25rem;
+            }
+            
+            button {
+                position: absolute;
+                width: 11rem;
+                transform: translateX(75%);
+            }
         }
     }
 }

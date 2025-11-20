@@ -136,16 +136,20 @@ body {
 }
 
 @media screen and (min-width: 48rem) {
+  body {
+    align-items: flex-start;
+    gap: 6.5rem;
+  }
   .background {
     width: 100%;
     height: 100vh;
-    position: absolute;
+    position: fixed;
     overflow: hidden;
   }
   .background__img {
     background: url("../assets/tablet/image-host.jpg") no-repeat top right/contain;
     width: 100%;
-    height: 80%;
+    height: 85%;
     position: absolute;
     opacity: 1;
   }
@@ -154,19 +158,47 @@ body {
     width: 14.5rem;
     height: 100%;
     position: absolute;
-    bottom: 14%;
-    right: -15%;
+    bottom: 9%;
+    right: -11%;
   }
   .content {
     z-index: 2;
+    align-items: flex-start;
+    width: 85%;
+    background-color: #121725;
+    padding-right: 4rem;
   }
   .content__text {
     order: 1;
+    text-align: start;
+    width: 85%;
   }
   .content__logos {
     order: 3;
+    padding-top: 1.5rem;
+    gap: 2.5rem;
+  }
+  .content__logos img {
+    max-height: 1.875rem;
+  }
+  .content__logos img:nth-child(3) {
+    max-height: 1.125rem;
+  }
+  .content__logos img:nth-child(4) {
+    max-height: 1.625rem;
   }
   .content__form {
     order: 2;
+    flex-direction: row;
+    position: relative;
+    width: 85%;
+  }
+  .content__form input {
+    height: 3.25rem;
+  }
+  .content__form button {
+    position: absolute;
+    width: 11rem;
+    transform: translateX(75%);
   }
 }/*# sourceMappingURL=styles.css.map */

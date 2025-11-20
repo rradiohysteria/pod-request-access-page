@@ -27,10 +27,6 @@ body {
     z-index: -1;
 }
 
-// .background__dots {
-//     display: none;
-// }
-
 .content {
     @include flex-center(column);
     gap: $spacing-500;
