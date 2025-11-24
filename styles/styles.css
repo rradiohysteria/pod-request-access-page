@@ -96,6 +96,9 @@ body {
   gap: 0.5rem;
   width: 100%;
 }
+.content__form__input {
+  width: 100%;
+}
 .content__form input {
   padding: 0.25rem 0.25rem;
   border-radius: 1.75rem;
@@ -104,8 +107,16 @@ body {
   border: none;
   height: 2.75rem;
   padding: 1.5rem;
+  color: white;
+  font-family: "Chivo", sans-serif;
+  font-weight: 700;
+  font-size: 0.875rem;
+  line-height: 2;
+  letter-spacing: 0rem;
+  margin-bottom: 0.5rem;
 }
 .content__form input::-moz-placeholder {
+  font-family: "Chivo", sans-serif;
   font-weight: 700;
   font-size: 0.875rem;
   line-height: 2;
@@ -114,12 +125,25 @@ body {
   opacity: 0.5;
 }
 .content__form input::placeholder {
+  font-family: "Chivo", sans-serif;
   font-weight: 700;
   font-size: 0.875rem;
   line-height: 2;
   letter-spacing: 0rem;
   color: #fff;
   opacity: 0.5;
+}
+.content__form .error {
+  outline: none;
+  border: 2px solid #fb3e3e;
+}
+.content__form .error-msg {
+  font-family: "Chivo", sans-serif;
+  font-weight: 700;
+  font-size: 0.875rem;
+  line-height: 2;
+  letter-spacing: 0rem;
+  color: #fb3e3e;
 }
 .content__form button {
   padding: 0.5rem 2rem;
@@ -129,10 +153,20 @@ body {
   height: 2.75rem;
   background-color: #54e6af;
   color: #121725;
+  font-family: "Chivo", sans-serif;
   font-weight: 700;
   font-size: 0.875rem;
   line-height: 2;
   letter-spacing: 0rem;
+  transition: background-color 0.1s ease-in-out;
+}
+.content__form button:hover {
+  background-color: #a9f2d7;
+  transition: background-color 0.1s ease-in-out;
+}
+
+.hidden {
+  display: none;
 }
 
 @media screen and (min-width: 48rem) {
@@ -145,21 +179,29 @@ body {
     height: 100vh;
     position: fixed;
     overflow: hidden;
+    inset: 0;
+  }
+  .background__wrapper {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 85%;
+    width: 100%;
   }
   .background__img {
     background: url("../assets/tablet/image-host.jpg") no-repeat top right/contain;
     width: 100%;
-    height: 85%;
     position: absolute;
+    inset: 0;
     opacity: 1;
   }
   .background__dots {
     background: url("../assets/desktop/bg-pattern-dots.svg") no-repeat bottom right/contain;
-    width: 14.5rem;
-    height: 100%;
+    width: 15rem;
+    height: 15rem;
     position: absolute;
-    bottom: 9%;
-    right: -11%;
+    bottom: -6%;
+    right: -15%;
   }
   .content {
     z-index: 2;
@@ -176,6 +218,7 @@ body {
   .content__logos {
     order: 3;
     padding-top: 1.5rem;
+    padding-bottom: 4rem;
     gap: 2.5rem;
   }
   .content__logos img {
@@ -189,16 +232,57 @@ body {
   }
   .content__form {
     order: 2;
-    flex-direction: row;
+    align-items: flex-start;
     position: relative;
     width: 85%;
   }
+  .content__form__input {
+    display: flex;
+    flex-direction: row;
+  }
   .content__form input {
     height: 3.25rem;
+    margin-bottom: 0;
   }
   .content__form button {
     position: absolute;
     width: 11rem;
-    transform: translateX(75%);
+    right: 1%;
+    top: 8%;
+  }
+  .content__form .btn-adjust {
+    top: 5%;
+  }
+  .content__form p {
+    padding-left: 1.5rem;
+  }
+}
+@media screen and (min-width: 90rem) {
+  body {
+    padding: 5rem;
+  }
+  .background__wrapper {
+    width: 60vw;
+    height: 100%;
+  }
+  .background__img {
+    background: url("../assets/desktop/image-host.jpg") no-repeat center right/contain;
+  }
+  .background__dots {
+    bottom: 12%;
+    right: 0.5rem;
+  }
+  .content {
+    width: 60%;
+    padding-top: 6.5rem;
+  }
+  .content__text h1 {
+    margin-bottom: 1.5rem;
+  }
+  .content__text p {
+    width: 75%;
+  }
+  .content__form {
+    width: 65%;
   }
 }/*# sourceMappingURL=styles.css.map */

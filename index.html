@@ -17,8 +17,10 @@
     <img src="./assets/desktop/logo.svg" alt="Pod logo">
   </header>
   <div class="background">
-    <div class="background__img"></div>
-    <div class="background__dots"></div>
+    <div class="background__wrapper">
+      <div class="background__img"></div>
+      <div class="background__dots"></div>
+    </div>
   </div>
   <main class="content">
     <div class="content__text">
@@ -33,9 +35,12 @@
       <img src="./assets/desktop/google-podcasts.svg" alt="google podcast logo">
       <img src="./assets/desktop/pocket-casts.svg" alt="pocket casts logo">
     </div>
-    <form class="content__form">
-      <input type="email" id="useremail" placeholder="Email address" aria-label="Email">
-      <button type="submit">Request access</button>
+    <form id="email-form" class="content__form" novalidate>
+      <div class="content__form__input">
+        <input type="email" id="useremail" placeholder="Email address" aria-label="Email">
+        <button id="submit-btn" type="submit">Request access</button>
+      </div>
+      <p id="error-msg" class="error-msg hidden">Test</p>
     </form>
   </main>
   <script src="./script.js"></script>

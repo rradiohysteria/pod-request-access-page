@@ -11,22 +11,31 @@
         height: 100vh;
         position: fixed;
         overflow: hidden;
+        inset: 0;
+
+        &__wrapper {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 85%;
+            width: 100%;
+        }
 
         &__img {
             background: url('../assets/tablet/image-host.jpg') no-repeat top right / contain;
             width: 100%;
-            height: 85%;
             position: absolute;
+            inset: 0;
             opacity: 1;
         }
 
         &__dots {
             background: url('../assets/desktop/bg-pattern-dots.svg') no-repeat bottom right / contain;
-            width: 14.5rem;
-            height: 100%;
+            width: 15rem;
+            height: 15rem;
             position: absolute;
-            bottom: 9%;
-            right: -11%;
+            bottom: -6%;
+            right: -15%;
         }
     }
     
@@ -46,6 +55,7 @@
         &__logos {
             order: 3;
             padding-top: $spacing-300;
+            padding-bottom: $spacing-800;
             gap: $spacing-500;
 
             img {
@@ -62,19 +72,74 @@
 
         &__form {
             order: 2;
-            flex-direction: row;
+            align-items: flex-start;
             position: relative;
             width: 85%;
 
+            &__input {
+                display: flex;
+                flex-direction: row;
+            }
+
             input {
                 height: 3.25rem;
+                margin-bottom: 0;
             }
             
             button {
                 position: absolute;
                 width: 11rem;
-                transform: translateX(75%);
+                right: 1%;
+                top: 8%;
             }
+
+            .btn-adjust {
+                top: 5%;
+            }
+
+            p {
+                padding-left: $spacing-300;
+            }
+        }
+    }
+}
+
+@media screen and (min-width: $breakpoint-desktop) {
+    body {
+        padding: $spacing-1000;
+    }
+    
+    .background {
+        &__wrapper {
+            width: 60vw;
+            height: 100%;
+        }
+
+        &__img {
+            background: url('../assets/desktop/image-host.jpg') no-repeat center right / contain;
+        }
+
+        &__dots {
+            bottom: 12%;
+            right: 0.5rem;
+        }
+    }
+
+    .content {
+        width: 60%;
+        padding-top: $spacing-1300;
+
+        &__text {
+            h1 {
+                margin-bottom: $spacing-300;
+            }
+            p {
+                width: 75%;
+            }
+        }
+
+        &__form {
+            width: 65%;
         }
     }
 }
